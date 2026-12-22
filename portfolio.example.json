@@ -4,16 +4,16 @@
     "silver": {"grams": 2000, "avg_cost_per_g": 140,  "name": "Silver (physical)"}
   },
   "stocks": {
-    "HINDCOPPER.NS": {"shares": 100, "avg_cost": 400.0, "name": "Hindustan Copper"}
+    "RELIANCE.NS": {"shares": 30, "avg_cost": 1300.0, "name": "Reliance Industries"}
   },
   "etfs": {
-    "GOLDBEES.NS":   {"units": 200, "avg_cost": 100.0, "name": "GoldBees",   "metal": "gold"},
-    "SILVERBEES.NS": {"units": 200, "avg_cost": 150.0, "name": "SilverBees", "metal": "silver"}
+    "HDFCGOLD.NS":   {"units": 200, "avg_cost": 100.0, "name": "HDFC Gold ETF",   "metal": "gold"},
+    "HDFCSILVER.NS": {"units": 200, "avg_cost": 150.0, "name": "HDFC Silver ETF", "metal": "silver"}
   },
   "price_alerts": {
     "gold_inr_per_gram":   {"above": 15000, "below": 10000},
     "silver_inr_per_gram": {"above": 200,   "below": 120},
-    "HINDCOPPER.NS":       {"above": 600,   "below": 300}
+    "RELIANCE.NS":         {"above": 1800,  "below": 1100}
   },
   "swap_to_silver_ladder": {"85": 0.25, "95": 0.25, "105": 0.25},
   "swap_back_ladder": {"70": 0.35, "60": 0.35, "50": 0.30}

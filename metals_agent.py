@@ -149,7 +149,7 @@ MEMORY = load_memory()
 DEMO_PRICES = {
     "GC=F": (4000.0, 3980.0), "SI=F": (50.0, 49.5), "USDINR=X": (90.0, 89.9),
     "PL=F": (1500.0, 1490.0), "PA=F": (1400.0, 1405.0),
-    "HINDCOPPER.NS": (450.0, 445.0), "GOLDBEES.NS": (110.0, 109.0), "SILVERBEES.NS": (140.0, 139.0),
+    "RELIANCE.NS": (1500.0, 1490.0), "HDFCGOLD.NS": (110.0, 109.0), "HDFCSILVER.NS": (140.0, 139.0),
 }
 
 
