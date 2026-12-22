@@ -35,9 +35,9 @@ def test_total_is_the_sum_of_holdings():
 def test_what_if_moves_etfs_with_their_metal_only():
     now = m.get_physical_metal_prices()["gold"]["local_inr_per_gram"]
     r = m.what_if_simulator(gold_price_inr_per_gram=now * 2)["holdings"]
-    assert r["GoldBees"]["hypothetical_value"] == 2 * 200 * 110
-    assert r["SilverBees"]["hypothetical_value"] == 200 * 140
-    assert r["Hindustan Copper"]["hypothetical_value"] == 100 * 450
+    assert r["HDFC Gold ETF"]["hypothetical_value"] == 2 * 200 * 110
+    assert r["HDFC Silver ETF"]["hypothetical_value"] == 200 * 140
+    assert r["Reliance Industries"]["hypothetical_value"] == 30 * 1500
 
 
 def test_ladder_step_fires_once(monkeypatch):
@@ -48,7 +48,7 @@ def test_ladder_step_fires_once(monkeypatch):
 
 def test_every_tool_claude_sees_actually_exists(monkeypatch):
     monkeypatch.setattr(m, "build_dashboard", lambda *a, **k: {"ok": True})
-    args = {"get_indian_stock_prices": {"symbols": ["GOLDBEES.NS"]},
+    args = {"get_indian_stock_prices": {"symbols": ["HDFCGOLD.NS"]},
             "set_local_prices": {"gold_inr_per_gram": 12000, "silver_inr_per_gram": 150}}
     assert len(m.tools) == 12
     for t in m.tools:
