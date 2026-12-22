@@ -1,0 +1,17 @@
+# Keys
+.env
+
+# Personal data
+portfolio.json
+memory.json
+portfolio_history.json
+sip_log.json
+youtube_channel_cache.json
+dashboard.html
+demo_output/
+
+# Python and macOS
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
